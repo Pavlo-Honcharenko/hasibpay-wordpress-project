@@ -11,6 +11,20 @@ https://hasibpay.com/
 
 ---
 
+## 📸 Preview
+
+➡️ [Homepage Screenshot](./screenshots/homepage-first-screen.png)
+
+---
+
+## 🎥 Demo Video
+
+The demo video shows page structure, and interactions.
+
+➡️ [Demo Video](./demo-video/)
+
+---
+
 ## 🧑‍💻 My Role
 - Front-End Developer  
 - WordPress Developer  
